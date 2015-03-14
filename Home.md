@@ -19,7 +19,7 @@ An off-line software application for GNU/Linux operating system is needed for ma
 
 ![Software block diagram](https://github.com/ODZ-UJF-AV-CR/SOCIS_2015/blob/master/block_diagram.jpg)
 
-The applications has to be ready for plugin drivers for further models of cosmic rays detectors which is under development in our department. Application for parsing a measured data has to have a sort of drivers for connection dosimeters/spectrometers with different kind of interfaces like RS232C, I2C, SPI, USB... The drivers for basic interfaces have to be part of the off-line application.
+The application has to be ready for plugin drivers for further models of cosmic rays detectors which is under development in our department. Application for parsing a measured data has to have a sort of drivers for connection dosimeters/spectrometers with different kind of interfaces like RS232C, I2C, SPI, USB... The drivers for basic interfaces have to be part of the off-line application.
 
 ![Liulin](http://hroch.ujf.cas.cz/~aircraft/images/liulin.jpg)
 
