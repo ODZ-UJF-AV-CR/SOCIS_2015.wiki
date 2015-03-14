@@ -14,5 +14,8 @@ Our group do systematic measurements with silicone spectrometers on board of air
 ## Task for a student in SOCIS program
 We need a database of measurements for visualization and sorting of our data for further research in the field of cosmic ray radiation. 
 
-An off-line software application for GNU/Linux operating system is needed for making snapshots of measured data. The snapshots will be presented for instance as png pictures and than will be displayed with some on-line web based application with selected attributes which have to be parsed from measurement data.
+An off-line software application for GNU/Linux operating system is needed for making snapshots of measured data. The snapshots will be presented for instance as png pictures and than will be displayed with some on-line web based application with selected attributes which have to be parsed from measurement data and from data about a track provided by airlines corporations.
 
+The applications has to be ready for plugin drivers for further models of dosimeters/spectrometers. Application for parsing data has to have a sort of drivers for connecting dosimeters/spectrometers with different kind of interfaces like RS232, USB, I2C. The drivers for basic interfaces have to be part of basic off-line application.
+
+![Liulin](http://hroch.ujf.cas.cz/~aircraft/images/liulin.jpg)
