@@ -2,7 +2,9 @@
 [Department of Radiation Dosimetry of the Nuclear Physics Institute of the Czech Academy of Sciences](http://www.odz.ujf.cas.cz/)
 ![SOCIS 2015](https://github.com/ODZ-UJF-AV-CR/SOCIS_2015/blob/master/socisLOGO.png)
 
-The research activities of the Department of Radiation Dosimetry lie at the border of basic and applied research in the domain of dosimetry of ionizing radiation. Research studies are often interdisciplinary and include physics, chemistry and biology. This ideas are done by group of scientist who measure cosmic rays radiation on board of aircraft. 
+The research activities of the Department of Radiation Dosimetry lie at the border of basic and applied research in the domain of dosimetry of ionizing radiation. Research studies are often interdisciplinary and include physics, chemistry and biology. 
+
+This ideas are done by group of scientist who measure cosmic rays radiation on board of aircraft. 
 
 ## Introduction
 Extreme solar events like coronal mass ejections and solar particle events can rapidly change the intensity, energy and composition of cosmic radiation. These events should change significantly doses of radiation of aircraft and spacecraft crew.
