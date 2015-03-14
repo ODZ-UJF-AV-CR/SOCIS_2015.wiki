@@ -16,6 +16,6 @@ We need a database of measurements for visualization and sorting of our data for
 
 An off-line software application for GNU/Linux operating system is needed for making snapshots of measured data. The snapshots will be presented for instance as png pictures and than will be displayed with some on-line web based application with selected attributes which have to be parsed from measurement data and from data about a track provided by airlines corporations.
 
-The applications has to be ready for plugin drivers for further models of dosimeters/spectrometers. Application for parsing data has to have a sort of drivers for connecting dosimeters/spectrometers with different kind of interfaces like RS232, USB, I2C. The drivers for basic interfaces have to be part of basic off-line application.
+The applications has to be ready for plugin drivers for further models of dosimeters/spectrometers. Application for parsing a measured data has to have a sort of drivers for connecting dosimeters/spectrometers with different kind of interfaces like RS232C, I2C, USB... The drivers for basic interfaces have to be part of the off-line application.
 
 ![Liulin](http://hroch.ujf.cas.cz/~aircraft/images/liulin.jpg)
