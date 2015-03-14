@@ -1,1 +1,1 @@
-[SOCIS](http://sophia.estec.esa.int/socis/)
+For further information please do not hesitate and contact the project coordinator Ondřej Ploc ([ploc@ujf.cas.cz](mailto:ploc@ujf.cas.cz)).
