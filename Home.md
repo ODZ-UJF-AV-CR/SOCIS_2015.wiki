@@ -20,6 +20,15 @@ The applications has to be ready for plugin drivers for further models of cosmic
 
 ![Liulin](http://hroch.ujf.cas.cz/~aircraft/images/liulin.jpg)
 
+### Requirements
+- Scripting languages
+- Data parsing
+- HTML plus web programming
+- Serial data Protocols
+- Measurement evaluation methods
+- Analytical thinking
+
+
 ### References
 
 Spectrometry of linear energy transfer and dosimetry measurements on board space- and aircrafts,
