@@ -35,6 +35,8 @@ The application has to be ready for plugin drivers for further models of cosmic 
 - Measurement evaluation methods
 - Analytical thinking
 
+## Expected result
+A public database will be developed and filled with measurements of cosmic rays.
 
 ### References
 
