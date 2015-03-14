@@ -9,6 +9,8 @@ This ideas are done by group of scientist who measure cosmic rays radiation on b
 ## Introduction
 Extreme solar events like coronal mass ejections and solar particle events can rapidly change the intensity, energy and composition of cosmic radiation. These events should change significantly doses of radiation of aircraft and spacecraft crew.
 
+![Cosmic Ray Shower](http://unews.utah.edu/wp-content/uploads/Protonshower1.jpg)
+
 Our group do systematic measurements of induced radiation from cosmic rays with silicone spectrometers on board of aircraft from the year 2001 till now. We have a bunch of measurements which is partially show for public at [Aircraft measurements web](http://hroch.ujf.cas.cz/~aircraft/ltm.html). 
 
 ![Liulin Measurements](http://hroch.ujf.cas.cz/~aircraft/images/routes.jpg)
