@@ -5,7 +5,7 @@
 The research activities of the Department of Radiation Dosimetry lie at the border of basic and applied research in the domain of dosimetry of ionizing radiation. Research studies are often interdisciplinary and include physics, chemistry and biology. This ideas are done by group of scientist who measure cosmic rays radiation on board of aircraft. 
 
 ## Introduction
-Extreme solar events like coronal mass ejections and solar particle events can rapidly change the intensity, energy and composition of cosmic radiation. 
+Extreme solar events like coronal mass ejections and solar particle events can rapidly change the intensity, energy and composition of cosmic radiation. This event shout increase significantly doses of radiation aircraft and spacecraft crew.
 
 Our group do systematic measurements with silicone spectrometers on board of aircraft from the year 2001 till now. We have a bunch of measurements which is partially show for public at [Aircraft measurements web](http://hroch.ujf.cas.cz/~aircraft/ltm.html). 
 
