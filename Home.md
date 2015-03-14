@@ -12,6 +12,7 @@ Our group do systematic measurements of induced radiation from cosmic rays with 
 ![Liulin Measurements](http://hroch.ujf.cas.cz/~aircraft/images/routes.jpg)
 
 ## Task for a student in SOCIS program
+### Cosmic Rays Aircraft Spectrometry Database Tools
 We need a database of measurements for visualization and sorting of our data and tools for parsing a data from detector devices. This database will be used for further research in the field of cosmic ray radiation. 
 
 An off-line software application for GNU/Linux operating system is needed for making snapshots of measured data. The snapshots will be presented for instance as png pictures and than will be displayed with some on-line web based application with selected attributes which have to be parsed from measurement data and from data about a track provided by airlines corporations.
