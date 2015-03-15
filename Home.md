@@ -4,14 +4,14 @@
 
 The research activities of the Department of Radiation Dosimetry lie at the border of basic and applied research in the domain of dosimetry of ionizing radiation. Research studies are often interdisciplinary and include physics, chemistry and biology. 
 
-This ideas are done by group of scientists who measure cosmic rays on board of aircraft. 
+These ideas are done by group of scientists who measure cosmic rays on board of aircraft. 
 
 ## Introduction
-Extreme solar events like coronal mass ejections and solar particle events can rapidly change the intensity, energy and composition of cosmic radiation. These events should change significantly doses of radiation of aircraft and spacecraft crew.
+Extreme solar events like coronal mass ejections and solar particle events can rapidly change the intensity, energy and composition of cosmic radiation. These events can change significantly doses of radiation of aircraft and spacecraft crew.
 
 ![Cosmic Ray Shower](http://unews.utah.edu/wp-content/uploads/Protonshower1.jpg)
 
-Our group do systematic measurements of induced radiation from cosmic rays with silicone spectrometers on board of aircraft from the year 2001 till now. We have a bunch of measurements which is partially show for public at [Aircraft measurements web](http://hroch.ujf.cas.cz/~aircraft/ltm.html). 
+Our group do systematic measurements of induced radiation from cosmic rays with silicone spectrometers on board of aircraft from the year 2001 till now. We have a bunch of measurements that are partially shown for public at [Aircraft measurements web](http://hroch.ujf.cas.cz/~aircraft/ltm.html). 
 
 ![Liulin Measurements](http://hroch.ujf.cas.cz/~aircraft/images/routes.jpg)
 
@@ -23,7 +23,7 @@ An off-line software application for GNU/Linux operating system is needed for ma
 
 ![Software block diagram](https://github.com/ODZ-UJF-AV-CR/SOCIS_2015/blob/master/block_diagram.jpg)
 
-The application has to be ready for plugin drivers for further models of cosmic rays detectors which is under development in our department. Application for parsing a measured data has to have a sort of drivers for connection dosimeters/spectrometers with different kind of interfaces like RS232C, I2C, SPI, USB... The drivers for basic interfaces have to be part of the off-line application.
+The application has to be ready for plugin drivers for further models of cosmic rays detectors that are under development in our department. Application for parsing a measured data has to have a sort of drivers for connection dosimeters/spectrometers with different kind of interfaces like RS232C, I2C, SPI, USB... The drivers for basic interfaces have to be part of the off-line application.
 
 ![Liulin](http://hroch.ujf.cas.cz/~aircraft/images/liulin.jpg)
 
